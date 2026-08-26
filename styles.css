@@ -2368,4 +2368,50 @@ button {
     }
 }
 
+/* ==========================================================================
+   TSP TABLES & DATA GRAPHICS STYLES
+   ========================================================================== */
+.comparison-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px 0;
+    border-radius: 8px;
+    border: 1px solid var(--color-border);
+    background: var(--color-bg-alt);
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.9rem;
+    color: var(--color-text);
+}
+
+.comparison-table th, 
+.comparison-table td {
+    padding: 14px 18px;
+    border-bottom: 1px solid var(--color-border);
+    white-space: normal !important; /* Ensure text wraps */
+    word-break: normal !important;  /* Wrap naturally */
+    overflow: visible !important;
+    text-overflow: clip !important;
+}
+
+.comparison-table th {
+    background: rgba(255, 255, 255, 0.03);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--card-theme, var(--color-primary));
+}
+
+.comparison-table tr:last-child td {
+    border-bottom: none;
+}
+
+.comparison-table tr:hover {
+    background: rgba(255, 255, 255, 0.015);
+}
+
+
 
