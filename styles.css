@@ -57,6 +57,12 @@
     --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
     --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* Contrast variables for banners & hints */
+    --banner-success-text: #1b5e20;   /* High contrast green */
+    --banner-warning-text: #b38f1e;   /* High contrast dark gold */
+    --hint-recommendation-text: #0d6efd; /* High contrast blue */
+    --hint-important-text: #c62828;      /* High contrast dark red */
 }
 
 /* Dark Mode Variables Override */
@@ -98,6 +104,12 @@
     --shadow-md: 0 8px 24px rgba(0,0,0,0.3);
     --shadow-lg: 0 16px 40px rgba(0,0,0,0.4);
     --shadow-glow: 0 0 20px rgba(165, 42, 42, 0.3);
+
+    /* Contrast variables override for dark theme */
+    --banner-success-text: #a5d6a7;   /* Soft readable green */
+    --banner-warning-text: #ffe082;   /* Soft readable gold */
+    --hint-recommendation-text: #9ec5fe; /* Soft readable blue */
+    --hint-important-text: #f87171;      /* Soft readable red */
 }
 
 /* ==========================================================================
@@ -2074,13 +2086,13 @@ button {
     padding: 12px 16px;
     border-radius: 6px;
     margin-top: 14px;
-    color: #81C784;
+    color: var(--banner-success-text);
 }
 
 .verdict-banner.warning {
     background: rgba(212, 175, 55, 0.08);
     border: 1px solid rgba(212, 175, 55, 0.25);
-    color: var(--color-accent-gold);
+    color: var(--banner-warning-text);
 }
 
 .verdict-banner i {
@@ -2200,21 +2212,21 @@ button {
 .subcard-hint.recommendation {
     background: rgba(13, 110, 253, 0.08);
     border: 1px solid rgba(13, 110, 253, 0.25);
-    color: var(--color-accent);
+    color: var(--hint-recommendation-text);
 }
 
 .subcard-hint.important {
     background: rgba(220, 53, 69, 0.08);
     border: 1px solid rgba(220, 53, 69, 0.25);
-    color: #F8D7DA;
+    color: var(--hint-important-text);
 }
 
 .subcard-hint.recommendation i {
-    color: var(--color-accent);
+    color: var(--hint-recommendation-text);
 }
 
 .subcard-hint.important i {
-    color: #E27C7C;
+    color: var(--hint-important-text);
 }
 
 .subcard-hint i {
@@ -2412,6 +2424,5 @@ button {
 .comparison-table tr:hover {
     background: rgba(255, 255, 255, 0.015);
 }
-
 
 
