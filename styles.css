@@ -953,9 +953,9 @@ button {
 }
 
 .cards-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-    gap: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
     margin-top: 48px;
 }
 
@@ -1842,7 +1842,7 @@ button {
         display: block;
     }
     .cards-grid {
-        grid-template-columns: 1fr;
+        gap: 24px;
     }
     .checklist-card {
         padding: 24px;
