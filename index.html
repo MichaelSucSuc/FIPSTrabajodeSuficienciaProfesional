@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Trabajo de Suficiencia Profesional | FIPS - UNSA</title>
+    <meta name="description" content="Guía interactiva para estructurar tu Trabajo de Suficiencia Profesional (TSP) en la Facultad de Ingeniería de Producción y Servicios - FIPS - UNSA.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&family=Outfit:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Favicon (University Shield Logo) -->
+    <link rel="icon" type="image/png" href="Logos/LogoUnsaSquare.png">
+</head>
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="main-header" id="mainHeader">
+        <div class="header-container">
+            <a href="#" class="logo-area">
+                <img src="Logos/LogoUnsaFIPS.png" alt="UNSA FIPS Logo" class="logo-img">
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#inicio" class="nav-link active" id="nav-inicio">Inicio</a>
+                <a href="#ruta" class="nav-link" id="nav-ruta">Ruta TSP</a>
+                <a href="#estructura" class="nav-link" id="nav-estructura">Estructura</a>
+                <a href="#comparativa" class="nav-link" id="nav-comparativa">Comparativa</a>
+                <a href="#checklist" class="nav-link" id="nav-checklist">Checklist</a>
+                <a href="#recursos" class="nav-link" id="nav-recursos">Recursos</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+                    <i data-lucide="moon" class="toggle-icon-moon"></i>
+                    <i data-lucide="sun" class="toggle-icon-sun"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                    <i data-lucide="menu" class="menu-icon"></i>
+                    <i data-lucide="x" class="close-icon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="inicio">
+        <div class="hero-grid-pattern"></div>
+        
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="faculty-tag animate-fade-in">
+                    <span class="badge-gold">FIPS 2026</span>
+                    <span class="tag-separator">•</span>
+                    <span>Modalidad TSP</span>
+                </div>
+                <h1 class="hero-title animate-slide-up">Guía Oficial para el <span class="highlight-text">Trabajo de Suficiencia Profesional</span></h1>
+                <p class="hero-subtitle animate-slide-up">Guía metodológica interactiva oficial adaptada para estructurar tu Trabajo de Suficiencia Profesional (TSP) en la FIPS - UNSA.</p>
+                <div class="hero-ctas animate-fade-in">
+                    <a href="#estructura" class="btn btn-accent ripple">
+                        <span>Explorar Capítulos</span>
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#checklist" class="btn btn-secondary">
+                        <span>Ver Checklist</span>
+                        <i data-lucide="check-square"></i>
+                    </a>
+                </div>
+                <div class="hero-disclaimer animate-fade-in" style="margin-top: 24px; display: flex; align-items: center; gap: 12px; background: rgba(212, 175, 55, 0.15); border: 2px solid var(--color-accent-gold); padding: 14px 18px; border-radius: 8px; max-width: 560px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);">
+                    <i data-lucide="shield-alert" style="color: var(--color-accent-gold); width: 24px; height: 24px; flex-shrink: 0;"></i>
+                    <span style="font-size: 0.9rem; line-height: 1.45; color: #FFFFFF; font-weight: 600;">
+                        Esta página funciona como una herramienta interactiva de orientación. No reemplaza las normativas y la asesoría de tu asesor institucional.
+                    </span>
+                </div>
+            </div>
+            <div class="hero-visual animate-fade-in">
+                <div class="illustration-wrapper">
+                    <div class="glowing-circle"></div>
+                    <div class="academic-portrait-frame">
+                        <div class="frame-inner">
+                            <img src="Logos/graduated_student.png" alt="Estudiante Graduado FIPS" class="hero-student-img">
+                            <div class="frame-overlay-badge">
+                                <i data-lucide="award"></i>
+                                <span>Éxito FIPS 2026</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Decorative Floating Badges -->
+                    <div class="floating-badge badge-1">
+                        <i data-lucide="briefcase" class="badge-icon"></i>
+                        <span>Experiencia</span>
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <i data-lucide="cpu" class="badge-icon"></i>
+                        <span>Ingeniería</span>
+                    </div>
+                    <div class="floating-badge badge-3">
+                        <i data-lucide="award" class="badge-icon"></i>
+                        <span>Suficiencia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section class="roadmap-section" id="ruta">
+        <div class="section-header text-center">
+            <span class="section-tag">Estructura Metodológica</span>
+            <h2 class="section-title">Tu ruta de Capítulos del TSP</h2>
+            <p class="section-subtitle">Sigue secuencialmente los 7 capítulos principales para formular un Trabajo de Suficiencia Profesional impecable.</p>
+        </div>
+
+        <div class="roadmap-container">
+            <div class="roadmap-scroll-wrapper">
+                <div class="roadmap-steps-grid" id="roadmapStepsGrid">
+                    <div class="roadmap-line">
+                        <div class="roadmap-progress-indicator" id="roadmapProgress"></div>
+                    </div>
+                    <div class="roadmap-step-node active" data-step="1" onclick="scrollToStep(1)">
+                        <div class="node-circle">I</div>
+                        <span class="node-label">Inf. General</span>
+                        <div class="node-tooltip">Capítulo I. Información General</div>
+                    </div>
+                    <div class="roadmap-step-node" data-step="2" onclick="scrollToStep(2)">
+                        <div class="node-circle">II</div>
+                        <span class="node-label">Organización</span>
+                        <div class="node-tooltip">Capítulo II. Descripción de la Organización</div>
+                    </div>
+                    <div class="roadmap-step-node" data-step="3" onclick="scrollToStep(3)">
+                        <div class="node-circle">III</div>
+                        <span class="node-label">Experiencia</span>
+                        <div class="node-tooltip">Capítulo III. Descripción de la Experiencia</div>
+                    </div>
+                    <div class="roadmap-step-node" data-step="4" onclick="scrollToStep(4)">
+                        <div class="node-circle">IV</div>
+                        <span class="node-label">Desarrollo</span>
+                        <div class="node-tooltip">Capítulo IV. Desarrollo de la Experiencia</div>
+                    </div>
+                    <div class="roadmap-step-node" data-step="5" onclick="scrollToStep(5)">
+                        <div class="node-circle">V</div>
+                        <span class="node-label">Resultados</span>
+                        <div class="node-tooltip">Capítulo V. Resultados Obtenidos</div>
+                    </div>
+                    <div class="roadmap-step-node" data-step="6" onclick="scrollToStep(6)">
+                        <div class="node-circle">VI</div>
+                        <span class="node-label">Análisis</span>
+                        <div class="node-tooltip">Capítulo VI. Análisis y Aporte Profesional</div>
+                    </div>
+                    <div class="roadmap-step-node" data-step="7" onclick="scrollToStep(7)">
+                        <div class="node-circle">VII</div>
+                        <span class="node-label">Cierre</span>
+                        <div class="node-tooltip">Capítulo VII. Conclusiones y Recomendaciones</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Structure Section -->
+    <section class="structure-section" id="estructura">
+        <div class="container">
+            <div class="section-header flex-header">
+                <div>
+                    <span class="section-tag">Guía de Capítulos</span>
+                    <h2 class="section-title">Estructura Detallada</h2>
+                </div>
+                <div class="search-box-container">
+                    <i data-lucide="search" class="search-icon"></i>
+                    <input type="text" id="sectionSearch" placeholder="Buscar por tema, palabra clave..." class="search-input" aria-label="Buscar secciones">
+                    <button class="clear-search-btn" id="clearSearch" aria-label="Limpiar búsqueda" style="display: none;">
+                        <i data-lucide="x"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Empty State -->
+            <div class="empty-search-state" id="emptySearchState" style="display: none;">
+                <i data-lucide="alert-circle" class="empty-icon"></i>
+                <h3>No se encontraron resultados</h3>
+                <p>Intenta buscando otros términos como "empresa", "diagnóstico", "RCA", "conclusiones" o "competencias".</p>
+                <button class="btn btn-secondary btn-sm" onclick="resetSearch()">Restaurar búsqueda</button>
+            </div>
+
+            <div class="cards-grid" id="cardsGrid">
+                
+                <!-- Card 01 -->
+                <div class="thesis-card reveal" data-step="1" data-category="problema">
+                    <div class="card-border-glow"></div>
+                    <div class="card-header">
+                        <span class="card-number">01</span>
+                        <div class="card-icon-container">
+                            <i data-lucide="user" class="card-icon"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-badge-row">
+                            <span class="card-category">Capítulo I</span>
+                            <span class="card-badge badge-important">Información General</span>
+                        </div>
+                        <h3 class="card-title">Información General del Profesional</h3>
+                        <p class="card-description"><strong>Objetivo del capítulo:</strong> Presenta la información general del profesional y de la experiencia laboral que sustenta el TSP. Su finalidad es demostrar que el egresado cuenta con una trayectoria profesional relacionada con el área de ingeniería y que las actividades descritas posteriormente en el TSP corresponden a experiencias laborales efectivamente desarrolladas. El estudiante debe presentar información clara, verificable y pertinente, evitando incluir información que no tenga relación con la experiencia profesional que será desarrollada en los capítulos posteriores.</p>
+                        
+                        <div class="card-key-points">
+                            <h4>Desglose de Secciones:</h4>
+                            <ul style="margin-bottom: 16px;">
+                                <li><strong>1.1 Datos del profesional:</strong> Datos generales del profesional (Nombres y apellidos, código universitario si corresponde, Escuela Profesional, Facultad, Grado académico o condición de egresado, y datos de contacto si son requeridos). <br><small style="color:var(--color-primary-light);">* Recomendación: utilizar únicamente la información solicitada por el reglamento o formato institucional.</small></li>
+                                <li><strong>1.2 Formación profesional:</strong> Describe la formación académica y profesional relacionada con las actividades que serán sustentadas en el TSP (Universidad, Escuela Profesional, Grado, Especializaciones, Diplomados, Cursos, Certificaciones y capacitaciones técnicas vinculadas). <br><small style="color:var(--color-primary-light);">* Importante: no es necesario presentar toda la trayectoria académica, priorizar la que permita comprender la competencia profesional.</small></li>
+                                <li><strong>1.3 Experiencia profesional:</strong> Trayectoria laboral relacionada con el ámbito de la ingeniería y, especialmente, con la experiencia que será desarrollada en el TSP (organizada cronológicamente).</li>
+                                <li><strong>1.4 Empresa o institución:</strong> Información de la organización (Denominación, Sector o actividad económica, Descripción general, Productos o servicios principales, Ubicación general, Organigrama y área). <br><small style="color:var(--color-accent);">* Advertencia: Proteger información confidencial (usar denominación genérica si es necesario).</small></li>
+                                <li><strong>1.5 Área o unidad de trabajo:</strong> Nombre del área, ubicación en la estructura, finalidad del área, actividades que desarrolla y su relación con el tema del TSP. (Ejemplo: Mantenimiento).</li>
+                                <li><strong>1.6 Periodo de experiencia profesional:</strong> Fecha de inicio, fecha de término, tiempo total de experiencia y periodos específicos de las actividades.</li>
+                                <li><strong>1.7 Cargo desempeñado:</strong> Denominación del cargo, área, nivel de responsabilidad y periodo en el puesto.</li>
+                                <li><strong>1.8 Funciones y responsabilidades:</strong> Funciones principales, actividades técnicas realizadas, responsabilidades asumidas, procesos en los que participó, herramientas, metodologías o tecnologías utilizadas, y resultados o productos generados.</li>
+                            </ul>
+                            <div style="background: var(--color-bg); padding: 12px; border-radius: 8px; border: 1px solid var(--color-border); margin-top: 16px;">
+                                <strong>Secuencia lógica que debe demostrar:</strong><br>
+                                <code style="font-size: 0.85rem; word-break: break-all;">Profesional → Formación → Experiencia → Empresa/Institución → Área → Periodo → Cargo → Funciones y responsabilidades</code>
+                            </div>
+                            <p style="margin-top: 12px; font-size: 0.85rem; font-style: italic; color: var(--color-text-muted);">
+                                <strong>Idea central:</strong> El Capítulo I no debe convertirse en un CV extenso. Debe funcionar como la base documental y contextual del TSP, justificando el desarrollo técnico posterior.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 02 -->
+                <div class="thesis-card reveal" data-step="2" data-category="teoria">
+                    <div class="card-border-glow"></div>
+                    <div class="card-header">
+                        <span class="card-number">02</span>
+                        <div class="card-icon-container">
+                            <i data-lucide="building-2" class="card-icon"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-badge-row">
+                            <span class="card-category">Capítulo II</span>
+                            <span class="card-badge badge-tip">Organización</span>
+                        </div>
+                        <h3 class="card-title">Descripción de la Organización</h3>
+                        <p class="card-description"><strong>Objetivo del capítulo:</strong> Presenta las características de la empresa o institución donde se desarrolló la experiencia profesional que sustenta el TSP. El propósito es proporcionar al lector el contexto organizacional, operativo y tecnológico necesario para comprender posteriormente las actividades desarrolladas, el problema abordado, las soluciones implementadas y los resultados obtenidos. Evitar convertir esto en una descripción excesivamente extensa o copiar información generalista de la página web.</p>
+                        
+                        <div class="card-key-points">
+                            <h4>Desglose de Secciones:</h4>
+                            <ul>
+                                <li><strong>2.1 Reseña de la empresa:</strong> Nombre, año de creación, antecedentes relevantes, misión y visión contextuales, productos o servicios principales y ámbito de operación.</li>
+                                <li><strong>2.2 Actividad económica:</strong> Sector, actividad principal, operaciones, usuarios o clientes y su relación con tu área de trabajo. (Ejemplos: Exploración en minería, intermediación financiera en banca).</li>
+                                <li><strong>2.3 Organización y estructura:</strong> Estructura jerárquica y organigrama enfocado en el área de la experiencia. Pregunta guía: ¿Dónde se encontraba mi área de trabajo y con qué otras áreas se relacionaba?</li>
+                                <li><strong>2.4 Área donde se desarrolló la experiencia:</strong> Nombre del área, finalidad, funciones principales, estructura interna, personal y responsabilidades relacionadas con el tema del TSP.</li>
+                                <li><strong>2.5 Procesos principales del área:</strong> Qué se hace, cómo se hace y quién participa (Diagramas de flujo, SIPOC, flujogramas o narrativas). (Ejemplo: Planificación → Programación → Ejecución → Registro en mantenimiento; o Levantamiento → Análisis → Diseño → Pruebas → Soporte en sistemas).</li>
+                                <li><strong>2.6 Recursos utilizados:</strong> Humanos (Ingenieros, técnicos, analistas), Materiales (Herramientas, repuestos, infraestructura), Financieros (si corresponde), de Información (Bases de datos, reportes, registros) y Tecnológicos (Software, plataformas, apps).</li>
+                                <li><strong>2.7 Equipos, sistemas o tecnologías involucradas:</strong> Detalle de equipos según especialidad:
+                                    <ul style="margin: 8px 0 0 16px; list-style-type: circle;">
+                                        <li><strong>I. Eléctrica:</strong> Tableros, protecciones, transformadores, SCADA, medición.</li>
+                                        <li><strong>I. Sistemas:</strong> Servidores, DB, ERP, apps, redes, cloud, seguridad, dev tools.</li>
+                                        <li><strong>I. Telecomunicaciones:</strong> Transmisión, routers/switches, antenas, radio, fibra, monitoreo.</li>
+                                        <li><strong>I. Mecánica:</strong> Maquinaria, equipos industriales, hidráulicos, neumáticos, diagnóstico.</li>
+                                        <li><strong>I. Industrial:</strong> Sistemas de producción, manufactura, ERP, herramientas de gestión.</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                            <div style="background: var(--color-bg); padding: 12px; border-radius: 8px; border: 1px solid var(--color-border); margin-top: 16px;">
+                                <strong>Secuencia lógica del capítulo:</strong><br>
+                                <code style="font-size: 0.85rem; word-break: break-all;">Organización → Actividad económica → Estructura → Área → Procesos → Recursos → Equipos/Sistemas/Tecnologías</code>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 03 -->
+                <div class="thesis-card reveal" data-step="3" data-category="direccion">
+                    <div class="card-border-glow"></div>
+                    <div class="card-header">
+                        <span class="card-number">03</span>
+                        <div class="card-icon-container">
+                            <i data-lucide="activity" class="card-icon"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-badge-row">
+                            <span class="card-category">Capítulo III</span>
+                            <span class="card-badge badge-important">Sustento</span>
+                        </div>
+                        <h3 class="card-title">Descripción de la Experiencia Profesional</h3>
+                        <p class="card-description"><strong>Objetivo del capítulo:</strong> Constituye el núcleo del Trabajo de Suficiencia Profesional, debido a que permite demostrar las competencias profesionales adquiridas por el egresado durante su experiencia laboral. El estudiante debe describir, analizar y sustentar una experiencia profesional relevante, mostrando su participación en la identificación de una necesidad o problema, el análisis de la situación, las actividades desarrolladas, las metodologías aplicadas, las herramientas utilizadas y los criterios técnicos empleados.</p>
+                        
+                        <div class="card-key-points">
+                            <h4>Desglose de Secciones:</h4>
+                            <ul>
+                                <li><strong>3.1 Contexto de la experiencia profesional:</strong> En qué situación se desarrollaron las actividades, qué proceso/proyecto estaba involucrado, circunstancias de origen y periodo.</li>
+                                <li><strong>3.2 Problema o necesidad identificada:</strong> Descripción del problema, impacto, consecuencias de no intervenir. (Ejemplos: demoras de tickets en Sistemas, fallas de protección en Eléctrica, indisponibilidad de equipos en Mecánica, tiempo de ciclo de producción en Industrial).</li>
+                                <li><strong>3.3 Diagnóstico de la situación inicial:</strong> Evidencia de la línea base mediante datos históricos, registros, indicadores (MTBF, MTTR, disponibilidad, fallas), mediciones o diagramas de causas.</li>
+                                <li><strong>3.4 Actividades profesionales desarrolladas:</strong> Qué se realizó, cómo, cuándo, qué información y herramientas se usaron, y qué resultado se obtuvo. (No es una simple lista de funciones).</li>
+                                <li><strong>3.5 Metodología o procedimiento aplicado:</strong> RCM, RCA, Lean Manufacturing, Six Sigma, Scrum, ITIL, DevOps, Gestión de riesgos, etc. Explicar cómo fue aplicada paso a paso.</li>
+                                <li><strong>3.6 Herramientas y tecnologías utilizadas:</strong> Software (Power BI, Excel, SQL, Python, ERP), de ingeniería (SCADA, equipos de diagnóstico) o de gestión (Pareto, Ishikawa, FMEA, 5W2H).</li>
+                                <li><strong>3.7 Criterios técnicos empleados:</strong> Parámetros y fundamentos técnicos para tomar decisiones (Normas nacionales/internacionales, manuales técnicos de fabricantes, criterios de seguridad/calidad).</li>
+                                <li><strong>3.8 Indicadores utilizados:</strong> Nombre, fórmula, unidad, periodicidad, valor inicial y final obtenido de los indicadores de la especialidad (MTBF, MTTR, disponibilidad, OEE, tiempo de resolución, ciclo).</li>
+                                <li><strong>3.9 Participación y responsabilidades del profesional:</strong> Qué hizo personalmente el egresado y cuál fue su nivel de responsabilidad. Demuestra tu aporte técnico individual.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 04 -->
+                <div class="thesis-card reveal" data-step="4" data-category="metodo">
+                    <div class="card-border-glow"></div>
+                    <div class="card-header">
+                        <span class="card-number">04</span>
+                        <div class="card-icon-container">
+                            <i data-lucide="settings" class="card-icon"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-badge-row">
+                            <span class="card-category">Capítulo IV</span>
+                            <span class="card-badge badge-important">Desarrollo</span>
+                        </div>
+                        <h3 class="card-title">Desarrollo de la Experiencia Profesional</h3>
+                        <p class="card-description"><strong>Objetivo del capítulo:</strong> Este es el capítulo principal y práctico del TSP donde se debe demostrar la experiencia real y el dominio de la profesión a través del desarrollo estructurado de las tareas. Permite al estudiante demostrar la secuencia: qué encontró → qué analizó → qué hizo → cómo lo hizo → qué resultado obtuvo → qué aportó.</p>
+                        
+                        <div class="card-key-points">
+                            <h4>Estructura Transversal:</h4>
+                            <ul>
+                                <li><strong>4.1 Contexto de la actividad profesional:</strong> Marco situacional específico.</li>
+                                <li><strong>4.2 Identificación de la necesidad o problemática:</strong> La brecha técnica a abordar.</li>
+                                <li><strong>4.3 Recopilación y análisis de información:</strong> Datos recabados en campo.</li>
+                                <li><strong>4.4 Diagnóstico de la situación inicial:</strong> Estado de partida documentado.</li>
+                                <li><strong>4.5 Metodología y herramientas utilizadas:</strong> Enfoques técnicos prácticos aplicados.</li>
+                                <li><strong>4.6 Desarrollo de las actividades profesionales:</strong> El trabajo de ingeniería ejecutado.</li>
+                                <li><strong>4.7 Implementación de las acciones o solución:</strong> Ejecución y puesta en marcha de la mejora.</li>
+                                <li><strong>4.8 Seguimiento y control:</strong> Monitoreo técnico de la solución.</li>
+                                <li><strong>4.9 Evaluación de resultados:</strong> Calificación del éxito de la intervención.</li>
+                                <li><strong>4.10 Aportes profesionales:</strong> Propuestas e innovaciones introducidas.</li>
+                                <li><strong>4.11 Lecciones aprendidas:</strong> Hallazgos útiles extraídos del proceso.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 05 -->
+                <div class="thesis-card reveal" data-step="5" data-category="impacto">
+                    <div class="card-border-glow"></div>
+                    <div class="card-header">
+                        <span class="card-number">05</span>
+                        <div class="card-icon-container">
+                            <i data-lucide="bar-chart-2" class="card-icon"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-badge-row">
+                            <span class="card-category">Capítulo V</span>
+                            <span class="card-badge badge-important">Resultados</span>
+                        </div>
+                        <h3 class="card-title">Resultados de la Experiencia Profesional</h3>
+                        <p class="card-description"><strong>Objetivo del capítulo:</strong> Expone el impacto medible y documentado de la intervención técnica en la organización. Se deben incluir tablas y gráficos que muestren datos reales, debidamente autorizados y comprobables, para realizar una comparación exhaustiva del antes y después.</p>
+                        
+                        <div class="card-key-points">
+                            <h4>Desglose de Secciones:</h4>
+                            <ul>
+                                <li><strong>5.1 Situación inicial:</strong> Resumen métrico de la línea base.</li>
+                                <li><strong>5.2 Resultados obtenidos:</strong> Métricas post-intervención.</li>
+                                <li><strong>5.3 Comparación antes y después:</strong> Gráficos e indicadores en contraste directo.</li>
+                                <li><strong>5.4 Indicadores de desempeño:</strong> Variaciones porcentuales de los KPI principales.</li>
+                                <li><strong>5.5 Impacto en la disponibilidad:</strong> Horas operativas ganadas.</li>
+                                <li><strong>5.6 Impacto en la confiabilidad:</strong> Estabilidad del sistema o maquinaria.</li>
+                                <li><strong>5.7 Reducción de fallas:</strong> Disminución en la tasa de interrupciones o fallos.</li>
+                                <li><strong>5.8 Reducción de tiempos de reparación:</strong> Optimización en el MTTR.</li>
+                                <li><strong>5.9 Impacto económico:</strong> Ahorros, retornos o justificación de inversión (si se puede sustentar).</li>
+                                <li><strong>5.10 Beneficios obtenidos para la organización:</strong> Valor añadido general.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 06 -->
+                <div class="thesis-card reveal" data-step="6" data-category="propuesta">
+                    <div class="card-border-glow"></div>
+                    <div class="card-header">
+                        <span class="card-number">06</span>
+                        <div class="card-icon-container">
+                            <i data-lucide="award" class="card-icon"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-badge-row">
+                            <span class="card-category">Capítulo VI</span>
+                            <span class="card-badge badge-important">Análisis</span>
+                        </div>
+                        <h3 class="card-title">Análisis y Aporte Profesional</h3>
+                        <p class="card-description"><strong>Objetivo del capítulo:</strong> Este capítulo se incorpora expresamente para diferenciar el TSP de una tesis académica. Responde a la pregunta fundamental: ¿Qué demuestra este trabajo respecto de la capacidad profesional y de ingeniería del egresado?</p>
+                        
+                        <div class="card-key-points">
+                            <h4>Desglose de Secciones:</h4>
+                            <ul>
+                                <li><strong>6.1 Competencias profesionales aplicadas:</strong> Explicación de cómo tu trabajo demuestra las habilidades del perfil de egreso.</li>
+                                <li><strong>6.2 Conocimientos de ingeniería aplicados:</strong> Ciencias, matemáticas y fundamentos aplicados.</li>
+                                <li><strong>6.3 Toma de decisiones técnicas:</strong> Por qué se optó por una solución y no otra.</li>
+                                <li><strong>6.4 Problemas técnicos enfrentados:</strong> Retos operacionales en campo.</li>
+                                <li><strong>6.5 Soluciones implementadas:</strong> Acciones correctivas inmediatas tomadas.</li>
+                                <li><strong>6.6 Aportes profesionales realizados:</strong> Innovaciones o mejoras procedimentales.</li>
+                                <li><strong>6.7 Lecciones aprendidas:</strong> Conclusiones personales del desarrollo real.</li>
+                                <li><strong>6.8 Propuestas de mejora:</strong> Alternativas y recomendaciones para optimizaciones futuras.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 07 -->
+                <div class="thesis-card reveal" data-step="7" data-category="planificacion">
+                    <div class="card-border-glow"></div>
+                    <div class="card-header">
+                        <span class="card-number">07</span>
+                        <div class="card-icon-container">
+                            <i data-lucide="file-check" class="card-icon"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-badge-row">
+                            <span class="card-category">Capítulo VII</span>
+                            <span class="card-badge badge-important">Conclusiones</span>
+                        </div>
+                        <h3 class="card-title">Conclusiones y Recomendaciones</h3>
+                        <p class="card-description"><strong>Objetivo del capítulo:</strong> Presenta la síntesis de los logros del TSP y propone recomendaciones técnicas basadas en la experiencia para la continuidad operativa de la empresa.</p>
+                        
+                        <div class="card-key-points">
+                            <h4>Desglose de Secciones:</h4>
+                            <ul>
+                                <li><strong>7.1 Conclusiones:</strong> Respuestas directas a los objetivos planteados.</li>
+                                <li><strong>7.2 Recomendaciones:</strong> Sugerencias técnicas aplicables al área de trabajo.</li>
+                                <li><strong>7.3 Oportunidades de mejora:</strong> Áreas o procesos que ameritan atención posterior.</li>
+                                <li><strong>7.4 Líneas de continuidad:</strong> Recomendaciones operativas para mantener los resultados.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table Section -->
+    <section class="comparison-section" id="comparativa">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Metodología Especializada</span>
+                <h2 class="section-title">Adaptación Oficial de Términos (Plan de Tesis vs. TSP)</h2>
+                <p class="section-subtitle">Evita forzar una experiencia profesional dentro de una estructura de investigación científica que no corresponde a tu modalidad de titulación.</p>
+            </div>
+
+            <!-- Naming Changes Panel -->
+            <div style="background: var(--color-bg-alt); padding: 32px; border-radius: var(--radius-lg); border: 1px solid var(--color-border); margin-bottom: 32px; box-shadow: var(--shadow-sm);">
+                <h3 style="font-size: 1.3rem; margin-bottom: 20px; color: var(--color-primary); display: flex; align-items: center; gap: 8px;">
+                    <i data-lucide="refresh-cw"></i>
+                    Cambio Recomendado de Nomenclatura para TSP
+                </h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
+                    <div style="background: var(--color-bg); padding: 16px; border-radius: 8px; border: 1px solid var(--color-border);">
+                        <span style="font-size: 0.8rem; text-transform: uppercase; color: var(--color-text-muted); font-weight: 700;">En vez de:</span>
+                        <h4 style="font-size: 0.95rem; margin-top: 4px; text-decoration: line-through; color: var(--color-text-muted);">Formulación del problema de investigación</h4>
+                        <span style="font-size: 0.8rem; text-transform: uppercase; color: var(--color-primary); font-weight: 700; display: block; margin-top: 8px;">Usar en TSP:</span>
+                        <h4 style="font-size: 1rem; margin-top: 4px; color: var(--color-text); font-weight: 700;">Identificación de la problemática profesional</h4>
+                    </div>
+                    <div style="background: var(--color-bg); padding: 16px; border-radius: 8px; border: 1px solid var(--color-border);">
+                        <span style="font-size: 0.8rem; text-transform: uppercase; color: var(--color-text-muted); font-weight: 700;">En vez de:</span>
+                        <h4 style="font-size: 0.95rem; margin-top: 4px; text-decoration: line-through; color: var(--color-text-muted);">Pregunta de investigación</h4>
+                        <span style="font-size: 0.8rem; text-transform: uppercase; color: var(--color-primary); font-weight: 700; display: block; margin-top: 8px;">Usar en TSP:</span>
+                        <h4 style="font-size: 1rem; margin-top: 4px; color: var(--color-text); font-weight: 700;">Problema o necesidad que motivó la intervención</h4>
+                    </div>
+                    <div style="background: var(--color-bg); padding: 16px; border-radius: 8px; border: 1px solid var(--color-border);">
+                        <span style="font-size: 0.8rem; text-transform: uppercase; color: var(--color-text-muted); font-weight: 700;">En vez de:</span>
+                        <h4 style="font-size: 0.95rem; margin-top: 4px; text-decoration: line-through; color: var(--color-text-muted);">Metodología de investigación</h4>
+                        <span style="font-size: 0.8rem; text-transform: uppercase; color: var(--color-primary); font-weight: 700; display: block; margin-top: 8px;">Usar en TSP:</span>
+                        <h4 style="font-size: 1rem; margin-top: 4px; color: var(--color-text); font-weight: 700;">Metodología y procedimiento aplicado</h4>
+                    </div>
+                    <div style="background: var(--color-bg); padding: 16px; border-radius: 8px; border: 1px solid var(--color-border);">
+                        <span style="font-size: 0.8rem; text-transform: uppercase; color: var(--color-text-muted); font-weight: 700;">En vez de:</span>
+                        <h4 style="font-size: 0.95rem; margin-top: 4px; text-decoration: line-through; color: var(--color-text-muted);">Validación de la propuesta</h4>
+                        <span style="font-size: 0.8rem; text-transform: uppercase; color: var(--color-primary); font-weight: 700; display: block; margin-top: 8px;">Usar en TSP:</span>
+                        <h4 style="font-size: 1rem; margin-top: 4px; color: var(--color-text); font-weight: 700;">Evaluación de los resultados obtenidos</h4>
+                    </div>
+                    <div style="background: var(--color-bg); padding: 16px; border-radius: 8px; border: 1px solid var(--color-border);">
+                        <span style="font-size: 0.8rem; text-transform: uppercase; color: var(--color-text-muted); font-weight: 700;">En vez de:</span>
+                        <h4 style="font-size: 0.95rem; margin-top: 4px; text-decoration: line-through; color: var(--color-text-muted);">Hipótesis</h4>
+                        <span style="font-size: 0.8rem; text-transform: uppercase; color: var(--color-primary); font-weight: 700; display: block; margin-top: 8px;">Usar en TSP:</span>
+                        <h4 style="font-size: 1rem; margin-top: 4px; color: var(--color-text); font-weight: 700;">Criterios e indicadores de evaluación</h4>
+                    </div>
+                </div>
+            </div>
+
+            <div class="comparison-table-wrapper">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Guía de Plan de Tesis (Enfoque Académico)</th>
+                            <th>Adaptación para TSP (Enfoque Profesional)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Descripción del problema</strong></td>
+                            <td>Situación problemática profesional</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Delimitación</strong></td>
+                            <td>Contexto y alcance de la experiencia</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Pregunta de investigación</strong></td>
+                            <td>Problema o necesidad profesional</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Estado del arte</strong></td>
+                            <td>Antecedentes técnicos/profesionales</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Marco teórico</strong></td>
+                            <td>Fundamentos técnicos y normativos</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Objetivo general</strong></td>
+                            <td>Objetivo de la experiencia profesional</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Objetivos específicos</strong></td>
+                            <td>Objetivos específicos de la intervención</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hipótesis</strong></td>
+                            <td>No necesariamente (usar Criterios e Indicadores)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tipo de investigación</strong></td>
+                            <td>Metodología/procedimiento profesional</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Enfoque</strong></td>
+                            <td>No necesariamente</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Alcance</strong></td>
+                            <td>Alcance de la experiencia</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Justificación</strong></td>
+                            <td>Justificación profesional y organizacional</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Alcance de propuesta</strong></td>
+                            <td>Alcance de la intervención</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Esquema de propuesta</strong></td>
+                            <td>Flujo/metodología de trabajo</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Validación</strong></td>
+                            <td>Evaluación de resultados</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Índice</strong></td>
+                            <td>Estructura del TSP</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Título</strong></td>
+                            <td>Título de la experiencia profesional</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Referencias</strong></td>
+                            <td>Referencias técnicas, científicas y normativas</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <p style="margin-top: 16px; font-size: 0.95rem; line-height: 1.5; color: var(--color-text-muted);">
+                <strong>Nota metodológica:</strong> La guía de tesis exige estado del arte con artículos recientes, hipótesis cuando corresponda, tipo/enfoque/alcance de investigación y validación de la propuesta; esos componentes tienen sentido para una tesis, pero no deben trasladarse mecánicamente a un TSP.
+            </p>
+        </div>
+    </section>
+
+    <!-- Checklist Section -->
+    <section class="checklist-section" id="checklist">
+        <div class="container">
+            <div class="checklist-card reveal">
+                <div class="checklist-header">
+                    <div class="checklist-header-text">
+                        <span class="section-tag">Autoevaluación</span>
+                        <h2 class="section-title">Lista de Verificación interactiva del TSP</h2>
+                        <p>Completa esta lista de verificación oficial interactiva basada en los requisitos de la Facultad para validar tu Trabajo de Suficiencia Profesional.</p>
+                    </div>
+                    <div class="checklist-progress-circle-container">
+                        <svg class="progress-ring" width="120" height="120">
+                            <circle class="progress-ring__circle-bg" stroke="var(--color-bg-alt)" stroke-width="8" fill="transparent" r="50" cx="60" cy="60"/>
+                            <circle class="progress-ring__circle" id="checklistProgressCircle" stroke="var(--color-accent)" stroke-width="8" fill="transparent" r="50" cx="60" cy="60"/>
+                        </svg>
+                        <div class="progress-ring-text" id="checklistProgressText">0%</div>
+                    </div>
+                </div>
+
+                <div class="checklist-grid-grouped">
+                    <!-- 1. Capitulo I -->
+                    <div class="checklist-category-card">
+                        <div class="category-header">
+                            <i data-lucide="user" class="category-icon"></i>
+                            <h3>1. Lista de Verificación del Capítulo I</h3>
+                        </div>
+                        <div class="category-items">
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap1-1">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He identificado claramente la experiencia profesional que sustenta mi TSP.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap1-2">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">La experiencia presentada está relacionada con mi formación profesional.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap1-3">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He indicado la empresa o institución donde desarrollé las actividades.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap1-4">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He identificado el área o unidad de trabajo.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap1-5">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He precisado el periodo de experiencia (inicio y término).</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap1-6">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He indicado el cargo desempeñado.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap1-7">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He descrito mis funciones y responsabilidades reales.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap1-8">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">Cuento con documentación que puede acreditar la experiencia presentada.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap1-9">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He considerado las restricciones de confidencialidad de la información utilizada.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap1-10">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">La información del Capítulo I guarda relación con el desarrollo profesional de los capítulos siguientes.</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- 2. Capitulo II -->
+                    <div class="checklist-category-card">
+                        <div class="category-header">
+                            <i data-lucide="building-2" class="category-icon"></i>
+                            <h3>2. Lista de Verificación del Capítulo II</h3>
+                        </div>
+                        <div class="category-items">
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap2-1">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He presentado una reseña pertinente de la organización.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap2-2">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He explicado la actividad económica o institucional.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap2-3">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He identificado la estructura organizacional relacionada con mi experiencia.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap2-4">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He ubicado claramente el área donde desarrollé mis actividades.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap2-5">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He descrito los principales procesos del área.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap2-6">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He identificado los recursos utilizados.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap2-7">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He descrito los equipos, sistemas o tecnologías relevantes.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap2-8">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">La información presentada está relacionada con mi experiencia profesional.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap2-9">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He evitado información innecesaria o repetitiva.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap2-10">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He respetado las restricciones de confidencialidad de la organización.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap2-11">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">Las figuras, diagramas y tablas utilizadas tienen fuente o referencia cuando corresponde.</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- 3. Capitulo III -->
+                    <div class="checklist-category-card">
+                        <div class="category-header">
+                            <i data-lucide="activity" class="category-icon"></i>
+                            <h3>3. Lista de Verificación del Capítulo III</h3>
+                        </div>
+                        <div class="category-items">
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap3-1">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He explicado el contexto específico de mi experiencia.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap3-2">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He identificado claramente el problema o necesidad.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap3-3">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He presentado evidencia de la situación inicial (línea base).</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap3-4">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He descrito las actividades profesionales que desarrollé.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap3-5">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He explicado la metodología aplicada (RCA, RCM, ITIL, Scrum, Lean, etc.).</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap3-6">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He explicado cómo utilicé las herramientas y tecnologías.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap3-7">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He identificado los criterios técnicos y normativas utilizadas.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap3-8">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He seleccionado indicadores de la especialidad relacionados con mi experiencia.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap3-9">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He diferenciado mi participación de la participación de otros profesionales.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap3-10">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">He sustentado las decisiones técnicas con información verificable.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap3-11">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">Existe coherencia entre el problema, diagnóstico, actividades, metodología e indicadores.</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="cap3-12">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">El capítulo demuestra mis competencias profesionales y no solamente mis funciones laborales.</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- 4. Revision Global -->
+                    <div class="checklist-category-card">
+                        <div class="category-header">
+                            <i data-lucide="clipboard-check" class="category-icon"></i>
+                            <h3>Revisión General del Reporte TSP</h3>
+                        </div>
+                        <div class="category-items">
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="glob-1">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">El reporte cuenta con el desarrollo detallado de la intervención técnica (Capítulo IV).</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="glob-2">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">Los resultados se presentan con tablas y gráficos del antes y después (Capítulo V).</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="glob-3">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">El análisis crítico del aporte profesional y las competencias está bien estructurado (Capítulo VI).</span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" class="checklist-cb" data-id="glob-4">
+                                <span class="custom-cb"></span>
+                                <span class="item-text">Las conclusiones responden a los objetivos y las recomendaciones son viables (Capítulo VII).</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="checklist-footer">
+                    <div class="checklist-status-bar">
+                        <div class="checklist-status-fill" id="checklistBarFill" style="width: 0%"></div>
+                    </div>
+                    <div class="checklist-actions">
+                        <button class="btn btn-secondary" onclick="resetChecklist()">
+                            <i data-lucide="refresh-cw"></i>
+                            <span>Reiniciar Lista</span>
+                        </button>
+                        <button class="btn btn-accent ripple" onclick="downloadChecklist()">
+                            <i data-lucide="download"></i>
+                            <span>Descargar Reporte</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="resources-section" id="recursos">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Recursos de Apoyo</span>
+                <h2 class="section-title">Herramientas Esenciales para tu TSP</h2>
+                <p class="section-subtitle">Bases de datos, normativas de citación y recursos académicos indispensables para tu reporte técnico.</p>
+            </div>
+
+            <div class="resources-grid">
+                
+                <!-- Resource 1 -->
+                <div class="resource-card reveal">
+                    <div class="resource-icon-box orange">
+                        <i data-lucide="database"></i>
+                    </div>
+                    <h3>Buscadores Académicos</h3>
+                    <p>Encuentra patentes, estándares y artículos científicos de ingeniería para robustecer tu marco técnico.</p>
+                    <div class="resource-list-container">
+                        <div class="resource-item">
+                            <div class="resource-info">
+                                <span class="resource-item-title">IEEE Xplore</span>
+                                <span class="resource-item-desc">Referente mundial en ingeniería eléctrica, telecomunicaciones y sistemas.</span>
+                            </div>
+                            <a href="https://ieeexplore.ieee.org/Xplore/home.jsp" target="_blank" rel="noopener noreferrer" class="resource-link">Acceder</a>
+                        </div>
+                        <div class="resource-item">
+                            <div class="resource-info">
+                                <span class="resource-item-title">Google Académico</span>
+                                <span class="resource-item-desc">Buscador abierto de artículos, tesis y libros técnicos.</span>
+                            </div>
+                            <a href="https://scholar.google.com" target="_blank" rel="noopener noreferrer" class="resource-link">Acceder</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Resource 2 -->
+                <div class="resource-card reveal">
+                    <div class="resource-icon-box gold">
+                        <i data-lucide="book-marked"></i>
+                    </div>
+                    <h3>Normativas y Formatos</h3>
+                    <p>Asegura la calidad bibliográfica y la citación en formato técnico del TSP.</p>
+                    <div class="resource-list-container">
+                        <div class="resource-item">
+                            <div class="resource-info">
+                                <span class="resource-item-title">Estilo de Citación IEEE</span>
+                                <span class="resource-item-desc">Formato oficial priorizado para reportes en ingeniería.</span>
+                            </div>
+                            <a href="https://wordvice.com/blog/ieee-citation-examples-guidelines/" target="_blank" rel="noopener noreferrer" class="resource-link">Ver Guía</a>
+                        </div>
+                        <div class="resource-item">
+                            <div class="resource-info">
+                                <span class="resource-item-title">Estilo APA 7ª Edición</span>
+                                <span class="resource-item-desc">Guía para el formateo y citación de fuentes administrativas y teóricas.</span>
+                            </div>
+                            <a href="https://normas-apa.org/wp-content/uploads/Guia-Normas-APA-7ma-edicion.pdf" target="_blank" rel="noopener noreferrer" class="resource-link">Ver PDF</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="brand-logo-row">
+                    <img src="Logos/LogoUnsa.png" alt="Logo UNSA" class="footer-logo-img">
+                    <h3>UNSA - FIPS</h3>
+                </div>
+                <p>Universidad Nacional de San Agustín de Arequipa<br>Facultad de Ingeniería de Producción y Servicios (FIPS)</p>
+                <div class="academic-year">Modalidad TSP: 2026</div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#ruta">Ruta de Capítulos</a></li>
+                    <li><a href="#estructura">Guía de Estructura</a></li>
+                    <li><a href="#comparativa">Tabla Comparativa</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Recursos Externos</h4>
+                <ul>
+                    <li><a href="https://www.unsa.edu.pe" target="_blank" rel="noopener noreferrer">Portal UNSA</a></li>
+                    <li><a href="https://fips.unsa.edu.pe" target="_blank" rel="noopener noreferrer">FIPS</a></li>
+                    <li><a href="https://scopus.com" target="_blank" rel="noopener noreferrer">Scopus</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Contacto FIPS</h4>
+                <ul class="footer-contact-list">
+                    <li><i data-lucide="map-pin" class="footer-contact-icon"></i> Pabellones FIPS, UNSA</li>
+                    <li><i data-lucide="mail" class="footer-contact-icon"></i> fips@unsa.edu.pe</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container" style="border-top: 1px solid rgba(255,255,255,0.05); padding-top: 24px; margin-top: 24px; display: flex; justify-content: center;">
+            <div style="display: flex; align-items: center; gap: 12px; background: rgba(212, 175, 55, 0.1); border: 1.5px solid var(--color-accent-gold); padding: 12px 18px; border-radius: 8px; max-width: 720px; text-align: left; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);">
+                <i data-lucide="shield-alert" style="color: var(--color-accent-gold); width: 22px; height: 22px; flex-shrink: 0;"></i>
+                <p style="font-size: 0.85rem; color: #E0E0E0; margin: 0; line-height: 1.5; font-weight: 600;">
+                    Esta página funciona como una herramienta interactiva de orientación para estructurar tu Trabajo de Suficiencia Profesional.
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 Facultad de Ingeniería de Producción y Servicios - FIPS - UNSA. Arequipa, Perú. Todos los derechos reservados.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                    <a href="#" aria-label="Linkedin"><i data-lucide="linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Disclaimer Modal Overlay -->
+    <div class="disclaimer-modal-overlay" id="disclaimerModal">
+        <div class="disclaimer-modal-card">
+            <div class="disclaimer-modal-icon">
+                <i data-lucide="shield-alert"></i>
+            </div>
+            <h2>Aviso Importante</h2>
+            <p>Esta página funciona como una herramienta de orientación y apoyo. No reemplaza las normativas ni la directiva del Trabajo de Suficiencia Profesional (TSP) de la FIPS.</p>
+            <button class="btn btn-accent disclaimer-btn ripple" id="closeDisclaimerBtn">Entendido e Ingresar</button>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="script.js"></script>
+</body>
+</html>
