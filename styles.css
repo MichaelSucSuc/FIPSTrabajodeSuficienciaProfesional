@@ -2425,4 +2425,15 @@ button {
     background: rgba(255, 255, 255, 0.015);
 }
 
+/* ==========================================================================
+   COVER PAGE DOWNLOAD SECTION STYLES
+   ========================================================================== */
+.cover-section {
+    padding: 80px 0;
+    background: var(--color-bg);
+    border-top: 1px solid var(--color-border);
+}
+
+
+
 
