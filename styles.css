@@ -2119,8 +2119,8 @@ button {
 }
 
 .subsections-visual-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    display: flex;
+    flex-direction: column;
     gap: 18px;
     margin-bottom: 24px;
 }
